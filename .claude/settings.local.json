@@ -3,7 +3,10 @@
     "allow": [
       "PowerShell(git init *)",
       "PowerShell(git config *)",
-      "PowerShell(git add *)"
+      "PowerShell(git add *)",
+      "PowerShell(git remote *)",
+      "PowerShell(git branch *)",
+      "PowerShell(git push *)"
     ]
   }
 }
