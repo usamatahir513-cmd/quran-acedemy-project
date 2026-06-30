@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qur'an Academy - Learn the Qur'an Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>📖 Qur'an Academy</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Learn the Qur'an with Expert Instructors</h2>
+            <p>Master Qur'anic knowledge through interactive online classes</p>
+            <button class="btn btn-primary" onclick="document.getElementById('courses').scrollIntoView({behavior: 'smooth'})">
+                Explore Courses
+            </button>
+        </div>
+        <div class="hero-decoration">
+            <div class="geometric-shape shape1"></div>
+            <div class="geometric-shape shape2"></div>
+            <div class="geometric-shape shape3"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-quran"></i>
+                    </div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from qualified Qur'anic scholars with years of experience</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Online Learning</h3>
+                    <p>Study at your own pace from anywhere in the world</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certification</h3>
+                    <p>Earn recognized certificates upon course completion</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Get help from our dedicated support team anytime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Tajweed Basics</h3>
+                    <p>Learn the proper pronunciation and recitation rules of the Qur'an</p>
+                    <div class="course-details">
+                        <span>Duration: 8 weeks</span>
+                        <span>Level: Beginner</span>
+                    </div>
+                    <button class="btn btn-secondary">Enroll Now</button>
+                </div>
+
+                <div class="course-card featured">
+                    <div class="course-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Qur'an Memorization</h3>
+                    <p>Memorize Surahs with structured guidance and regular assessments</p>
+                    <div class="course-details">
+                        <span>Duration: 12 weeks</span>
+                        <span>Level: Intermediate</span>
+                    </div>
+                    <button class="btn btn-primary">Enroll Now</button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <h3>Islamic Studies</h3>
+                    <p>Explore Islamic history, theology, and Qur'anic interpretation</p>
+                    <div class="course-details">
+                        <span>Duration: 10 weeks</span>
+                        <span>Level: Advanced</span>
+                    </div>
+                    <button class="btn btn-secondary">Enroll Now</button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Qur'anic Arabic</h3>
+                    <p>Master the language of the Qur'an with vocabulary and grammar</p>
+                    <div class="course-details">
+                        <span>Duration: 14 weeks</span>
+                        <span>Level: Intermediate</span>
+                    </div>
+                    <button class="btn btn-secondary">Enroll Now</button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Qur'an Writing</h3>
+                    <p>Learn Islamic calligraphy and proper Qur'anic manuscript writing</p>
+                    <div class="course-details">
+                        <span>Duration: 6 weeks</span>
+                        <span>Level: Beginner</span>
+                    </div>
+                    <button class="btn btn-secondary">Enroll Now</button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Family Package</h3>
+                    <p>Learn together with family members at discounted rates</p>
+                    <div class="course-details">
+                        <span>Duration: Flexible</span>
+                        <span>Level: All Levels</span>
+                    </div>
+                    <button class="btn btn-secondary">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Our Academy</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Empowering Students Through Qur'anic Knowledge</h3>
+                    <p>Founded in 2015, Qur'an Academy has been dedicated to providing high-quality Islamic education to students worldwide. Our mission is to make Qur'anic learning accessible, engaging, and transformative for learners of all ages and backgrounds.</p>
+                    <p>With over 10,000+ students from 50+ countries, we've maintained the highest standards of Islamic scholarship and educational excellence.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h4>10K+</h4>
+                            <p>Students</p>
+                        </div>
+                        <div class="stat">
+                            <h4>50+</h4>
+                            <p>Countries</p>
+                        </div>
+                        <div class="stat">
+                            <h4>100+</h4>
+                            <p>Instructors</p>
+                        </div>
+                        <div class="stat">
+                            <h4>98%</h4>
+                            <p>Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <div class="visual-pattern"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Student Testimonials</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p>"The Tajweed course completely transformed my Qur'an recitation. The instructors are so patient and knowledgeable. I highly recommend this academy!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-circle"></i>
+                        </div>
+                        <div>
+                            <h4>Ahmed M.</h4>
+                            <p>Tajweed Student</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p>"I've memorized 3 complete Surahs thanks to the structured approach of this academy. The support team is incredibly responsive and helpful."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-square"></i>
+                        </div>
+                        <div>
+                            <h4>Fatima K.</h4>
+                            <p>Memorization Student</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p>"The Qur'anic Arabic course opened my eyes to the beauty of the language. I can now understand the Qur'an at a much deeper level. Fantastic instructors!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-triangle"></i>
+                        </div>
+                        <div>
+                            <h4>Muhammad R.</h4>
+                            <p>Arabic Student</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p>"My whole family took the courses together. It's been a wonderful bonding experience. The curriculum is comprehensive and well-organized."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-diamond"></i>
+                        </div>
+                        <div>
+                            <h4>Ayesha L.</h4>
+                            <p>Family Package</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="container">
+            <h2 class="section-title">Affordable Pricing Plans</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <div class="price">$29<span>/month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 1 Course Access</li>
+                        <li><i class="fas fa-check"></i> Email Support</li>
+                        <li><i class="fas fa-check"></i> Course Materials</li>
+                        <li><i class="fas fa-times"></i> Live Sessions</li>
+                    </ul>
+                    <button class="btn btn-secondary">Choose Plan</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <span class="popular-badge">MOST POPULAR</span>
+                    <h3>Premium</h3>
+                    <div class="price">$79<span>/month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> All Courses</li>
+                        <li><i class="fas fa-check"></i> 24/7 Support</li>
+                        <li><i class="fas fa-check"></i> Live Classes</li>
+                        <li><i class="fas fa-check"></i> Certificates</li>
+                    </ul>
+                    <button class="btn btn-primary">Choose Plan</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Elite</h3>
+                    <div class="price">$149<span>/month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> All Premium Features</li>
+                        <li><i class="fas fa-check"></i> 1-on-1 Tutoring</li>
+                        <li><i class="fas fa-check"></i> Priority Support</li>
+                        <li><i class="fas fa-check"></i> Custom Curriculum</li>
+                    </ul>
+                    <button class="btn btn-secondary">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>info@quranacademy.com</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>Online - Serving Worldwide</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Qur'an Academy</h4>
+                    <p>Empowering students with Qur'anic knowledge and Islamic education globally.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Qur'an Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
