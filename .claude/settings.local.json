@@ -6,7 +6,9 @@
       "PowerShell(git add *)",
       "PowerShell(git remote *)",
       "PowerShell(git branch *)",
-      "PowerShell(git push *)"
+      "PowerShell(git push *)",
+      "PowerShell(git commit *)",
+      "PowerShell(gh *)"
     ]
   }
 }
